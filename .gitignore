@@ -1,0 +1,16 @@
+# Claude
+CLAUDE.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Data (large files)
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
